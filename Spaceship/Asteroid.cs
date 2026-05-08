@@ -1,4 +1,5 @@
 ﻿using Microsoft.Xna.Framework;
+using System;
 
 namespace Spaceship
 {
@@ -11,6 +12,8 @@ namespace Spaceship
         public Asteroid(int newSpeeed)
         {
             speed = newSpeeed;
+            Random random = new Random();
+            position = new Vector2(1380, random.Next(0, 721));
         }
 
         public void Update(GameTime gameTime)
